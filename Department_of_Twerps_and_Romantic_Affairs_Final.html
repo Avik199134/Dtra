@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Department of Twerps and Romantic Affairs</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f3f2f1;color:#0b0c0c}
+.header{background:#0b0c0c;color:#fff;padding:18px 0}
+.wrap{max-width:760px;margin:auto;padding:0 20px}
+.logo{font-size:28px;font-weight:bold}
+main{background:#fff;padding:40px 20px 60px}
+.tag{display:inline-block;background:#00703c;color:#fff;padding:6px 10px;border-radius:4px;font-weight:bold}
+.notice{border-left:8px solid #1d70b8;background:#f8f8f8;padding:16px;margin:24px 0}
+h1{font-size:42px} ul{line-height:1.9}
+button{background:#00703c;color:#fff;border:none;padding:14px 22px;font-size:18px;border-radius:4px;cursor:pointer}
+#result{display:none;margin-top:24px;padding:18px;background:#e8f5e9;border-radius:6px}
+.small{color:#555}
+</style>
+</head>
+<body>
+<header class="header"><div class="wrap"><div class="logo">Department of Twerps and Romantic Affairs</div></div></header>
+
+<main><div class="wrap">
+<span class="tag">Decision: Approved</span>
+
+<h1>Date 8 Approval Review</h1>
+
+<p><strong>Reference:</strong> DTRA-08-2026</p>
+
+<div class="notice">
+Following a routine review by the Department of Twerps and Romantic Affairs, your participation in the Dating Programme has been approved for progression to the next stage.
+</div>
+
+<p>Your file has been reviewed against the Department's rigorous and entirely arbitrary criteria:</p>
+
+<ul>
+<li>✔ Can speak English (just).</li>
+<li>✔ Breathing.</li>
+<li>✔ Disabled.</li>
+<li>✔ Quite funny, but not as funny as this Department.</li>
+<li>✔ No clear evidence of being a menace.</li>
+<li>✔ Quite fun.</li>
+</ul>
+
+<h2>Conditions of Provisional Approval (Date 9)</h2>
+
+<ul>
+<li>✔ Cuddles.</li>
+<li>✔ Dancing and more walkies.</li>
+<li>✔ Feeding me.</li>
+<li>✔ Being funny.</li>
+<li>✔ Buying a farm with two donkeys.</li>
+<li>✔ Sub-24-hour response time to nude pics.</li>
+<li>✔ Pigeon fighting.</li>
+</ul>
+
+
+<h2>Next Assessment</h2>
+
+<p><strong>Date 9</strong> has been provisionally authorised, subject to acceptance of the above conditions.</p>
+
+<button onclick="ack()">Accept Provisional Approval</button>
+
+
+<div id="result">
+<h2>✔ Acceptance received.</h2>
+<p id="stamp"></p>
+<p>Thank you.</p>
+<p><strong>Status:</strong> Cleared to proceed to <strong>Date 9</strong>.</p>
+<p>The Department looks forward to observing your performance during the next assessment.</p>
+<p><em>Failure to cuddle may result in administrative delays.</em></p>
+<p class="small"><strong>Appeals Process:</strong> If you believe this decision has been made in error, please do not contact the Department. We are notoriously difficult to reach.</p>
+</div>
+
+
+</div></main>
+
+<script>
+function ack(){
+const now=new Date();
+const t=now.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+document.getElementById('stamp').innerHTML='Acceptance recorded at <strong>'+t+'</strong>.';
+document.getElementById('result').style.display='block';
+window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
